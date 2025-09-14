@@ -11,7 +11,7 @@ const Mail = () => {
    
 
     useEffect(() => {
-        axios.get("http://localhost:3000/history")
+        axios.get("https://bullkmail-pro-chatbot-4.onrender.com/history")
             .then(res => setHistory(res.data))
     }, [])
 
@@ -22,7 +22,7 @@ const Mail = () => {
     }
     function handlesend() {
         setstatus(true)
-        axios.post("http://localhost:3000/sendMail", { msg: msg, emailList: emailList, subject: subject})
+        axios.post("https://bullkmail-pro-chatbot-4.onrender.com/sendMail", { msg: msg, emailList: emailList, subject: subject})
             .then(function (data) {
                 if (data.data === true) {
                     alert("Mail Send successfully")
