@@ -25,7 +25,7 @@ const PrisePlan = () => {
      </ul>
 </div>
 
-<div className='border rounded-2xl w-fit p-3 shadow-xl space-y-4'>
+{/* <div className='border rounded-2xl w-fit p-3 shadow-xl space-y-4'>
     <h2 className='bg-blue-500 text-white rounded-xl font-bold'>👑Most Popular</h2>
     <h1 className='font-bold text-black'>Professional</h1>
     <p className='text-gray-500'>Most popular for growth business</p>
@@ -38,7 +38,7 @@ const PrisePlan = () => {
         <li>✅premium templates</li>
         <li>✅priority support</li>
      </ul>
-</div>
+</div> */}
 </div>
 
 
